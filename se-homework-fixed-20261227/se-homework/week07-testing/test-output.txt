@@ -1,0 +1,21 @@
+
+> week07-testing@1.0.0 test
+> node --test tests/unit.test.js tests/api.test.js tests/e2e.test.js
+
+✔ POST /api/todos 新增後 GET 列表看得到 (51.160607ms)
+✔ POST 空標題回 400 (49.499575ms)
+✔ toggle 與 DELETE (11.92778ms)
+✔ 使用者流程：開首頁 → 新增 → 列表出現 → 標記完成 → 刪除 (116.53818ms)
+✔ create 新增待辦，id 遞增 (1.204998ms)
+✔ create 空標題丟錯 (0.388152ms)
+✔ toggle 切換完成狀態 (0.218418ms)
+✔ remove 刪除 (0.238427ms)
+✔ validateTitle (0.182544ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 583.950848

@@ -1,0 +1,3 @@
+Hello Git Flow
+這是 main 分支的初始版本。
+新增功能：在 feature/add-greeting 分支加入問候訊息。

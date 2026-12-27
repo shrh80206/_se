@@ -1,0 +1,6 @@
+✔ test_count_chinese
+✔ test_count_words
+✔ test_to_fullwidth
+✔ test_extract_chinese
+✔ test_punctuation_normalize
+全部測試通過

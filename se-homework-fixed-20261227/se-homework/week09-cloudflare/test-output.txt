@@ -1,0 +1,12 @@
+✔ pickPair 平民詞與臥底詞不同
+✔ deal 6 人 1 臥底：人數正確
+✔ deal 臥底恰好 1 人
+✔ deal 平民拿到平民詞
+✔ deal 人數太少丟錯
+✔ GET / 回 200 且含標題
+✔ GET /api/words 回一組詞
+✔ GET /api/deal?n=8&spy=2 臥底 2 人
+✔ GET /api/deal 人數錯誤回 400
+✔ 未知路徑回 404
+
+結果：10 通過、0 失敗
