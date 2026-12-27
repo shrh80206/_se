@@ -95,7 +95,7 @@ curl -s -b cookies.txt http://127.0.0.1:8000/schedule   # 200，課表頁
 
 ## 已知限制（示範版取捨）
 
-- 密碼在 `data.json` 是明文、直接比對。真實系統必須雜湊儲存（例如用 `hashlib.pbkdf2_hmac` 加鹽），這裡為了讓同學看懂流程先簡化。
+- 密碼已改為 hashlib 加鹽雜湊儲存：`data.json` 只存 `pbkdf2_sha256$迭代次數$鹽(hex)$雜湊(hex)`（每位學生獨立鹽值、200000 次迭代），登入時以 `hashlib.pbkdf2_hmac` 重算並用 `hmac.compare_digest` 比對，不存明文密碼。
 - Session 存在記憶體，server 重啟後所有人都要重新登入；真實系統會存資料庫或 Redis（記憶體資料庫）。
 - 資料用單一 JSON 檔，沒有資料庫的交易與索引；多人同時選課只用一把 lock（鎖）保護，人數大時不夠用。
 - 只有學生角色，沒有老師／行政人員後台，也沒有忘記密碼、公告、繳費等真實校務功能。
