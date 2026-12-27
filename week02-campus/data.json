@@ -205,7 +205,7 @@
             "grade_level": 4,
             "id": "411110001",
             "name": "\u738b\u5c0f\u660e",
-            "password": "demo1234"
+            "password_hash": "pbkdf2_sha256$200000$7765656b30322d73616c742d313131323130353136$f8e73d58afa7e7c5aa7d144abb3541abb5960491ca3544e79206ad69a166bbf3"
         },
         {
             "class_name": "\u8cc7\u5de5\u4e09\u7532",
@@ -213,7 +213,7 @@
             "grade_level": 3,
             "id": "411110002",
             "name": "\u6797\u5c0f\u83ef",
-            "password": "demo1234"
+            "password_hash": "pbkdf2_sha256$200000$7765656b30322d73616c742d313131323130353137$45afbd8a00cc0cfb93dca113de573d127facbefee3c3e042c34338aae94412d2"
         }
     ]
 }
