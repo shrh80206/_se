@@ -1,6 +1,6 @@
 # 第9週：Cloudflare Workers 網站應用
 
-「誰是臥底發詞小工具」，用 Cloudflare Workers 寫成，呼應期末專案《誰是臥底 Online》。
+「誰是臥底發詞小工具」，用 Cloudflare Workers 寫成，呼應期末專案《誰是臥底 Online》。正式網址：https://spy-word-dealer.shrh80206.workers.dev （已部署上線）。
 
 ## 功能
 - `GET /`：發詞介面（輸入玩家數、臥底數，按發詞）
@@ -17,7 +17,7 @@
 2. 安裝工具：`npm install -g wrangler`
 3. 登入：`wrangler login`（會開瀏覽器授權）。
 4. 在本資料夾執行：`wrangler deploy`
-5. 部署完成會給一個 `https://spy-word-dealer.<你的帳號>.workers.dev` 網址，開啟即可使用。
+5. 部署完成會給一個 `https://spy-word-dealer.shrh80206.workers.dev` 網址，開啟即可使用。
 6. 本機開發可用 `wrangler dev` 開本機伺服器即時預覽。
 
 ## 本機測試結果（node test-local.mjs）
