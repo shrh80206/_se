@@ -10,12 +10,12 @@
 
 | 第幾週 | 習題內容 | 有上課且準時繳交 | 補交 | 附上請假證明 | 作業連結 |
 |---|---|---|---|---|---|
-| 第10週 | 寫套件發布到公開套件庫 | 未註明 | 未註明 | 未註明 | [week10-package](./week10-package/) |
-| 第11週 | 期末作品整理 README | 未註明 | 未註明 | 未註明 | [week11-final](./week11-final/) |
-| 第12週 | 從 LLM API 到 Agent | 未註明 | 未註明 | 未註明 | [week12-agent](./week12-agent/) |
-| 第13週 | 用 AI 和 minilib 學習 Lean 數學證明 | 未註明 | 未註明 | 未註明 | [week13-lean](./week13-lean/) |
-| 第14週 | 作品展示登記與上課筆記 | 未註明 | 未註明 | 未註明 | [week14-notes](./week14-notes/) |
-| 第15週 | 作品展示登記與上課筆記 | 未註明 | 未註明 | 未註明 | [week15-notes](./week15-notes/) |
+| 第10週 | 寫套件發布到公開套件庫 | ✅ | — | — | [week10-package](./week10-package/) |
+| 第11週 | 期末作品整理 README | ✅ | — | — | [week11-final](./week11-final/) |
+| 第12週 | 從 LLM API 到 Agent | ✅ | — | — | [week12-agent](./week12-agent/) |
+| 第13週 | 用 AI 和 minilib 學習 Lean 數學證明 | ✅ | — | — | [week13-lean](./week13-lean/) |
+| 第14週 | 作品展示登記與上課筆記 | ✅ | — | — | [week14-notes](./week14-notes/) |
+| 第15週 | 作品展示登記與上課筆記 | ✅ | — | — | [week15-notes](./week15-notes/) |
 
 ## 每週作業總表
 
