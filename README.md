@@ -1,6 +1,7 @@
 # 現代軟體工程 期末作業入口
 
 - 學生：陳昱瑄
+- 班級：資工四
 - 學號：111210516
 - GitHub：https://github.com/shrh80206
 - 課程倉庫：https://github.com/ccc115a/_se
@@ -76,9 +77,10 @@
 | 項目 | 內容 |
 |------|------|
 | 課程 | [現代軟體工程](https://github.com/ccc112b/_se) |
+| 學生 | 陳昱瑄 |
+| 班級 | 資工四 |
 | 老師 | 陳鍾誠 |
-| 學生 | 施睿鴻 |
-| 學號 | 1140103 |
+| 學號 | 111210516 |
 | 老師介紹 | [ccc.md](https://github.com/ccc112b/_se/blob/main/ccc.md) |
 
 
