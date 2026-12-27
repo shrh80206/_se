@@ -14,15 +14,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Print week02 password hashes (temporary)
-        run: |
-          python3 - <<'PY'
-          import hashlib
-          for sid in ("111210516", "111210517"):
-              salt = f"week02-salt-{sid}".encode()
-              digest = hashlib.pbkdf2_hmac("sha256", b"demo1234", salt, 200000).hex()
-              print(sid, salt.hex(), digest)
-          PY
 
       - name: Start services
         working-directory: week06-docker
