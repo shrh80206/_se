@@ -1,0 +1,53 @@
+name: week06-docker
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "week06-docker/**"
+      - ".github/workflows/week06-docker.yml"
+
+jobs:
+  docker-compose-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Print week02 password hashes (temporary)
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          for sid in ("111210516", "111210517"):
+              salt = f"week02-salt-{sid}".encode()
+              digest = hashlib.pbkdf2_hmac("sha256", b"demo1234", salt, 200000).hex()
+              print(sid, salt.hex(), digest)
+          PY
+
+      - name: Start services
+        working-directory: week06-docker
+        run: docker compose up --build -d
+
+      - name: Wait and curl localhost:8080
+        run: |
+          sleep 5
+          for i in $(seq 1 15); do
+            if curl -fsS http://localhost:8080/; then
+              echo "\ncurl OK"
+              exit 0
+            fi
+            echo "waiting... ($i)"
+            sleep 2
+          done
+          echo "curl failed"
+          exit 1
+
+      - name: Show logs
+        if: always()
+        working-directory: week06-docker
+        run: docker compose logs
+
+      - name: Stop services
+        if: always()
+        working-directory: week06-docker
+        run: docker compose down
