@@ -6,7 +6,7 @@
 - 本機示範目錄：`demo-repo/`
 - 說明：本作業的分支示範在本機建立 demo repository（儲存庫）完成；
   本說明與 `demo-repo/app.txt` 隨作業一起上傳到課程倉庫，
-  但 demo 本身沒有另外 push（推送）成獨立的 GitHub 專案、也沒有真的開 Pull Request。
+  另外已真的完成 fork 與 Pull Request：fork 倉庫 https://github.com/shrh80206/git-examples ，分支 `week04-pr`，新增 `week04-111210516.txt`（內容：111210516 陳昱瑄），Pull Request：https://github.com/se-test-examples/git-examples/pull/3 。
 - 注意：上傳的 `demo-repo/` 只含 `app.txt`，不含 `.git` 目錄，
   所以在倉庫裡看不到分支紀錄；分支與合併的完整紀錄（指令與實際輸出）
   寫在本說明第 6 節，以文字紀錄為準。
