@@ -68,7 +68,7 @@ GitHub Flow（GitHub 分支工作流程）比較輕量：只有一條長期存�
 
 ## 5. 實際指令流程
 
-以下指令以學生帳號 `shrh80206` 為例。`<repo>`（儲存庫名稱）與 `<owner>`（原作者帳號）請換成實際名稱；demo 流程沒有真的執行 push（推送）或建立 Pull Request（拉取請求），只有本說明檔隨作業上傳。
+以下指令以學生帳號 `shrh80206` 為例。`<repo>`（儲存庫名稱）與 `<owner>`（原作者帳號）請換成實際名稱；本次 fork / 分支 / Pull Request 已真的執行（fork https://github.com/shrh80206/git-examples ，分支 `week04-pr`，Pull Request https://github.com/se-test-examples/git-examples/pull/3 ）。
 
 ### 5.1 Fork（分叉複製）與 Clone（複製到本機）
 
