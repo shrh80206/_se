@@ -1,6 +1,6 @@
 # 第10週：Python 套件 zh-text-tools
 
-中文文字處理小工具，準備發布到 PyPI（Python 套件庫）的套件。
+中文文字處理小工具，已發布到 PyPI（Python 套件庫）：https://pypi.org/project/zh-text-tools/0.1.0/ ，安裝指令 `pip install zh-text-tools`。
 
 ## 功能
 - `count_chinese(text)`：計算中文字數
@@ -50,4 +50,4 @@ python3 -m build        # 產生 dist/*.whl 與 dist/*.tar.gz
 ✔ test_punctuation_normalize
 全部測試通過
 ```
-打包（`python3 -m build`）：成功產生 `dist/zh_text_tools-0.1.0-py3-none-any.whl` 與 `dist/zh_text_tools-0.1.0.tar.gz`，可打包驗證完成（尚未上傳 PyPI）。
+打包（`python3 -m build`）：成功產生 `dist/zh_text_tools-0.1.0-py3-none-any.whl` 與 `dist/zh_text_tools-0.1.0.tar.gz`，打包驗證完成，並已發布到 PyPI：https://pypi.org/project/zh-text-tools/0.1.0/ 。
