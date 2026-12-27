@@ -10,13 +10,13 @@
 
 | 第幾週 | 習題內容 | 有上課且準時繳交 | 補交 | 附上請假證明 | 作業連結 |
 |---|---|---|---|---|---|
-| 第9週 | 網站應用架到 Cloudflare | ✅ | — | — | [week09-cloudflare](./week09-cloudflare/) |
-| 第10週 | 寫套件發布到公開套件庫 | ✅ | — | — | [week10-package](./week10-package/) |
-| 第11週 | 期末作品整理 README | ✅ | — | — | [week11-final](./week11-final/) |
-| 第12週 | 從 LLM API 到 Agent | ✅ | — | — | [week12-agent](./week12-agent/) |
-| 第13週 | 用 AI 和 minilib 學習 Lean 數學證明 | ✅ | — | — | [week13-lean](./week13-lean/) |
-| 第14週 | 作品展示登記與上課筆記 | ✅ | — | — | [week14-notes](./week14-notes/) |
-| 第15週 | 作品展示登記與上課筆記 | ✅ | — | — | [week15-notes](./week15-notes/) |
+| 第9週 | 網站應用架到 Cloudflare | 否 | 是 |  | https://github.com/shrh80206/_se/tree/main/week09-cloudflare 與 https://spy-word-dealer.shrh80206.workers.dev |
+| 第10週 | 寫套件發布到公開套件庫 | 否 | 是 |  | https://github.com/shrh80206/_se/tree/main/week10-package 與 https://pypi.org/project/zh-text-tools/0.1.0/ |
+| 第11週 | 期末作品整理 README | 否 | 是 |  | https://github.com/shrh80206/_se/tree/main/week11-final |
+| 第12週 | 從 LLM API 到 Agent | 否 | 是 |  | https://github.com/shrh80206/_se/tree/main/week12-agent |
+| 第13週 | 用 AI 和 minilib 學習 Lean 數學證明 | 否 | 是 |  | https://github.com/shrh80206/_se/tree/main/week13-lean |
+| 第14週 | 作品展示登記與上課筆記 | 否 | 是 |  | https://github.com/shrh80206/_se/tree/main/week14-notes |
+| 第15週 | 作品展示登記與上課筆記 | 否 | 是 |  | https://github.com/shrh80206/_se/tree/main/week15-notes |
 
 ## 每週作業總表
 
