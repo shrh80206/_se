@@ -14,6 +14,8 @@ week02-campus：校園校務系統（教學示範版）
     PORT=8080 python3 app.py  # 改用其他 port
 """
 
+import hashlib
+import hmac
 import html
 import json
 import os
@@ -56,6 +58,20 @@ SESSIONS: dict[str, str] = {}
 
 def find_student(student_id: str):
     return next((s for s in DATA["students"] if s["id"] == student_id), None)
+
+
+def verify_password(student, password: str) -> bool:
+    """data.json 只存 pbkdf2_sha256$迭代次數$鹽(hex)$雜湊(hex)，不存明文密碼。"""
+    try:
+        algorithm, iterations, salt_hex, expected = student["password_hash"].split("$")
+        if algorithm != "pbkdf2_sha256":
+            return False
+        digest = hashlib.pbkdf2_hmac(
+            "sha256", password.encode(), bytes.fromhex(salt_hex), int(iterations)
+        ).hex()
+    except (KeyError, ValueError):
+        return False
+    return hmac.compare_digest(digest, expected)
 
 
 def course_by_code(code: str):
