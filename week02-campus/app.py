@@ -328,9 +328,8 @@ class Handler(BaseHTTPRequestHandler):
 
         if path == "/login":
             student = find_student(form.get("student_id", "").strip())
-            # 示範版：明文比對。真實系統密碼必須雜湊儲存（見 README）。
-            if student and secrets.compare_digest(
-                    student["password"], form.get("password", "")):
+            # 密碼以 hashlib 加鹽雜湊儲存（見 README），登入時重算比對。
+            if student and verify_password(student, form.get("password", "")):
                 token = secrets.token_urlsafe(32)
                 SESSIONS[token] = student["id"]
                 cookie = f"session={token}; HttpOnly; Path=/; SameSite=Lax"
