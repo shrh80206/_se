@@ -137,3 +137,9 @@ curl -s -o /dev/null -w "HTTP %{http_code}\n" http://127.0.0.1:18000/nope    # H
    密碼這類敏感資訊不該寫死在版控裡。
 6. **服務要能優雅降級**：資料庫沒就緒時，app 回報狀態而不是直接崩潰，
    健康檢查端點（`/health`）讓人與系統都能快速判斷服務是否活著。
+## GitHub Actions 實測
+
+已用 GitHub Actions 在 ubuntu 上實測：進 `week06-docker` 執行 `docker compose up --build -d`、等待後 `curl http://localhost:8080/`、印出 `docker compose logs`、最後 `docker compose down`，結果成功。
+
+- Workflow：`.github/workflows/week06-docker.yml`
+- 成功 run：https://github.com/shrh80206/_se/actions/runs/52075804969
