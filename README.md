@@ -10,7 +10,7 @@
 
 | 第幾週 | 習題內容 | 有上課且準時繳交 | 補交 | 附上請假證明 | 作業連結 |
 |---|---|---|---|---|---|
-| 第10週 | 寫套件發布到公開套件庫 | ❌ 未發布 | — | — | [week10-package](./week10-package/) |
+| 第10週 | 寫套件發布到公開套件庫 | ✅ | — | — | [week10-package](./week10-package/) |
 | 第11週 | 期末作品整理 README | ✅ | — | — | [week11-final](./week11-final/) |
 | 第12週 | 從 LLM API 到 Agent | ✅ | — | — | [week12-agent](./week12-agent/) |
 | 第13週 | 用 AI 和 minilib 學習 Lean 數學證明 | ✅ | — | — | [week13-lean](./week13-lean/) |
@@ -30,7 +30,7 @@
 | 第7週 | 網站應用 + 三種測試（單元/系統/e2e） | [week07-testing](./week07-testing/) | ✅ 完成 |
 | 第8週 | 有價值的專案程式（回到習題3實作） | [week08-project](./week08-project/) | 完成 |
 | 第9週 | 網站應用架到 Cloudflare | [week09-cloudflare](./week09-cloudflare/) | 程式完成、本機測試 10/10 通過，待部署上線 |
-| 第10週 | 寫套件發布到公開套件庫 | [week10-package](./week10-package/) | 套件完成、測試通過，待發布到 PyPI |
+| 第10週 | 寫套件發布到公開套件庫 | [week10-package](./week10-package/) | ✅ 已發布到 PyPI：https://pypi.org/project/zh-text-tools/0.1.0/ |
 | 第11週 | 期末作品整理 README | [week11-final](./week11-final/) | 完成 |
 | 第12週 | 從 LLM API 到 Agent | [week12-agent](./week12-agent/) | ✅ 完成 |
 | 第13週 | 用 AI 和 minilib 學習 Lean 數學證明 | [week13-lean](./week13-lean/) | ✅ 完成 |
