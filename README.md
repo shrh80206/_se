@@ -31,8 +31,7 @@
 | 第7週 | 網站應用 + 三種測試（單元/系統/e2e） | [week07-testing](./week07-testing/) | ✅ 完成 |
 | 第8週 | 有價值的專案程式（回到習題3實作） | [week08-project](./week08-project/) | 完成 |
 | 第9週 | 網站應用架到 Cloudflare | [week09-cloudflare](./week09-cloudflare/) | ✅ 已部署：https://spy-word-dealer.shrh80206.workers.dev |
-| 第9週 | 網站應用架到 Cloudflare | ✅ | — | — | [week09-cloudflare](./week09-cloudflare/) |
-| 第10週 | 寫套件發布到公開套件庫 | [week10-package](./week10-package/) | ✅ 已發布到 PyPI：https://pypi.org/project/zh-text-tools/0.1.0/ |
+ | 第10週 | 寫套件發布到公開套件庫 | [week10-package](./week10-package/) | ✅ 已發布到 PyPI：https://pypi.org/project/zh-text-tools/0.1.0/ |
 | 第11週 | 期末作品整理 README | [week11-final](./week11-final/) | 完成 |
 | 第12週 | 從 LLM API 到 Agent | [week12-agent](./week12-agent/) | ✅ 完成 |
 | 第13週 | 用 AI 和 minilib 學習 Lean 數學證明 | [week13-lean](./week13-lean/) | ✅ 完成 |
