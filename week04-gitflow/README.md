@@ -247,4 +247,4 @@ Hello Git Flow
 
 ## 8. 結論
 
-Git Flow（Git 分支工作流程）適合版本管理嚴謹的產品，GitHub Flow（GitHub 分支工作流程）適合快速迭代的專案。兩者共同的核心都一樣：主線保持穩定、工作在分支進行、合併前經過審查。本作業已在本機完整示範 branch（分支）、commit（提交）、merge（合併）與 log graph（歷史圖）驗證，紀錄見第 6 節（上傳內容不含 `.git`，倉庫裡看不到分支紀錄）；fork（分叉複製）與 Pull Request（拉取請求）部分只寫流程說明，demo 本身沒有真的 push（推送）成獨立專案。
+Git Flow（Git 分支工作流程）適合版本管理嚴謹的產品，GitHub Flow（GitHub 分支工作流程）適合快速迭代的專案。兩者共同的核心都一樣：主線保持穩定、工作在分支進行、合併前經過審查。本作業已在本機完整示範 branch（分支）、commit（提交）、merge（合併）與 log graph（歷史圖）驗證，紀錄見第 6 節（上傳內容不含 `.git`，倉庫裡看不到分支紀錄）；fork（分叉複製）與 Pull Request（拉取請求）已實際完成：https://github.com/se-test-examples/git-examples/pull/3
